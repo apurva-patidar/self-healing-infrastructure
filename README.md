@@ -108,13 +108,17 @@ The NGINX container should automatically return to the running state.
 
 ## Screenshots
 
-Add project screenshots in the `screenshots/` directory:
+### NGINX Application
+![NGINX Running](screenshots/nginx-running.png)
 
-- NGINX application running
-- Prometheus monitoring
-- Alertmanager dashboard
-- Ansible automatic recovery logs
-- NGINX container after recovery
+### Prometheus Monitoring
+![Prometheus Monitoring](screenshots/prometheus-monitoring.png)
+
+### Alertmanager Dashboard
+![Alertmanager](screenshots/alertmanager.png)
+
+### Ansible Automatic Recovery
+![Ansible Recovery](screenshots/ansible-recovery.png)
 
 ## Learning Outcomes
 
