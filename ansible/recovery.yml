@@ -1,0 +1,12 @@
+---
+- name: Self-Healing NGINX Recovery
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  tasks:
+    - name: Restart failed NGINX container
+      community.docker.docker_container:
+        name: self-healing-nginx
+        state: started
+        restart: true
