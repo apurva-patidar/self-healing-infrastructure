@@ -60,7 +60,7 @@ Prometheus monitors application availability using Blackbox Exporter. When NGINX
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/apurva-patidar/self-healing-infrastructure.git
 cd self-healing-infrastructure
 ```
 
